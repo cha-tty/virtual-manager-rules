@@ -13,7 +13,8 @@ Claude を使う場合は、このリポジトリを参照させる方法が使�
 必要に応じて、次のファイルも参照します。
 
 - `rules/member-prompts.md`（担当者への提示文）
-- `rules/posting.md`（情報が揃ったときの投稿への誘導）
+- `rules/posting.md`（情報が揃ったときのシートへの入力）
+- `rules/progress.md`（入力済みの案件への進捗報告）
 - `docs/design.md`（全体設計）
 
 ## 開始時に渡す指示文（原文）

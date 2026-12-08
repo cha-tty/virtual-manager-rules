@@ -21,6 +21,7 @@
 | `rules/format.md` | 統一フォーマット（AIが返す形の定義） |
 | `rules/member-prompts.md` | 担当者の作業画面に出す提示文のカタログ |
 | `rules/posting.md` | 情報が揃ったときに、Claudeが大元スプレッドシートへ直接入力する仕組み |
+| `rules/progress.md` | 入力済みの案件・タスクへの進捗報告と、シートへの反映の仕組み |
 | `ai/` | 使うAIごとの設定方法と指示文（Claude／Gemini／ChatGPT／Apps Script／貼り付け用） |
 | `templates/sheet-structure.md` | 大元スプレッドシート（9タブ）の構造定義 |
 | `templates/csv/` | 各タブのヘッダーのみのCSV（取り込み用） |
